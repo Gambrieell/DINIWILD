@@ -1,7 +1,7 @@
 const products=[
 {id:1,name:"Brinquedo mordedor",category:"brinquedos",description:"Diversão para gastar energia.",price:39.9,image:"https://images.unsplash.com/photo-1535294435445-d7249524ef2e?auto=format&fit=crop&w=700&q=80",tag:"MAIS QUERIDO"},
 {id:2,name:"Caminha aconchego",category:"conforto",description:"Um cantinho só dele.",price:129.9,image:"https://images.unsplash.com/photo-1541599540903-216a46ca1dc0?auto=format&fit=crop&w=700&q=80",tag:"CONFORTO"},
-{id:3,name:"Coleira passeio",category:"passeio",description:"Para explorar com segurança.",price:54.9,image:"https://images.unsplash.com/photo-1589924691995-400dc9 more?auto=format&fit=crop&w=700&q=80",tag:"DIA A DIA"},
+{id:3,name:"Coleira passeio",category:"passeio",description:"Para explorar com segurança.",price:54.9,image:"https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=700&q=80",tag:"DIA A DIA"},
 {id:4,name:"Bolinha divertida",category:"brinquedos",description:"A brincadeira não tem hora.",price:24.9,image:"https://images.unsplash.com/photo-1535294435445-d7249524ef2e?auto=format&fit=crop&w=700&q=80",tag:"DIVERSÃO"}
 ];
 const money=value=>value.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
